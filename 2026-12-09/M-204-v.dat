@@ -1,0 +1,142 @@
+[
+    {
+        "name": "Békásmegyer, Újmegyeri tér",
+        "lng": 19.065995,
+        "lat": 47.602606
+    },
+    {
+        "name": "Bálint György utca",
+        "lng": 19.065117,
+        "lat": 47.599989
+    },
+    {
+        "name": "Hatvany Lajos utca / Juhász Gyula utca",
+        "lng": 19.063308,
+        "lat": 47.597156
+    },
+    {
+        "name": "Hímző utca",
+        "lng": 19.05876,
+        "lat": 47.597174
+    },
+    {
+        "name": "Békásmegyer H",
+        "lng": 19.056447,
+        "lat": 47.597426
+    },
+    {
+        "name": "Szolgáltatóház",
+        "lng": 19.058055,
+        "lat": 47.601245
+    },
+    {
+        "name": "Madzsar József utca / Hadrianus utca",
+        "lng": 19.059267,
+        "lat": 47.603002
+    },
+    {
+        "name": "Budakalász, Auchan áruház",
+        "lng": 19.062341,
+        "lat": 47.61151
+    },
+    {
+        "name": "Bagaria utca",
+        "lng": 19.083142,
+        "lat": 47.590199
+    },
+    {
+        "name": "Ungvári utca",
+        "lng": 19.08189,
+        "lat": 47.587313
+    },
+    {
+        "name": "Rév utca",
+        "lng": 19.081689,
+        "lat": 47.584794
+    },
+    {
+        "name": "Fóti út",
+        "lng": 19.081555,
+        "lat": 47.582375
+    },
+    {
+        "name": "Béla utca",
+        "lng": 19.081462,
+        "lat": 47.580321
+    },
+    {
+        "name": "Tungsram",
+        "lng": 19.081112,
+        "lat": 47.576205
+    },
+    {
+        "name": "Tímár utca",
+        "lng": 19.080764,
+        "lat": 47.572266
+    },
+    {
+        "name": "Zsilip utca",
+        "lng": 19.079991,
+        "lat": 47.567904
+    },
+    {
+        "name": "Károlyi István utca",
+        "lng": 19.079192,
+        "lat": 47.565566
+    },
+    {
+        "name": "Újpest, Árpád út hajóállomás",
+        "lng": 19.078314,
+        "lat": 47.562796
+    },
+    {
+        "name": "Lőwy Izsák utca",
+        "lng": 19.079522,
+        "lat": 47.56106
+    },
+    {
+        "name": "Újpest-városkapu M",
+        "lng": 19.083468,
+        "lat": 47.560492
+    },
+    {
+        "name": "Újpest-központ M",
+        "lng": 19.090683,
+        "lat": 47.560184
+    },
+    {
+        "name": "Erzsébet utca",
+        "lng": 19.095306,
+        "lat": 47.559705
+    },
+    {
+        "name": "Árpád üzletház",
+        "lng": 19.099824,
+        "lat": 47.560378
+    },
+    {
+        "name": "Árpád Kórház",
+        "lng": 19.102961,
+        "lat": 47.561033
+    },
+    {
+        "name": "Víztorony",
+        "lng": 19.106869,
+        "lat": 47.562093
+    },
+    {
+        "name": "Hubay Jenő tér",
+        "lng": 19.117925,
+        "lat": 47.562905
+    },
+    {
+        "name": "Széchenyi tér",
+        "lng": 19.120815,
+        "lat": 47.564491
+    },
+    {
+        "name": "Rákospalota, Kossuth utca",
+        "lng": 19.126305,
+        "lat": 47.568755
+    }
+]
