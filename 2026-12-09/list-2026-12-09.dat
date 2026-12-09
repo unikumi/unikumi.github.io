@@ -1,0 +1,12 @@
+[
+    {
+        "name": "104 + Rp. - Dunakeszi, Auchan áruház",
+        "geojson": "2026-12-09/G-104-o.dat",
+        "markers": "2026-12-09/M-104-o.dat"
+    },
+      {
+        "name": "104 - Dk. - Rákospalota, Kossuth u.",
+        "geojson": "2026-12-09/G-104-v.dat",
+        "markers": "2026-12-09/M-104-v.dat"
+    }
+  ]
