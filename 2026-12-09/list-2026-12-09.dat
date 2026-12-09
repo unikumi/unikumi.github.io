@@ -8,5 +8,15 @@
         "name": "104 - Dk. - Rákospalota, Kossuth u.",
         "geojson": "2026-12-09/G-104-v.dat",
         "markers": "2026-12-09/M-104-v.dat"
+    },
+    {
+        "name": "204 + Rp. - Békásmegyer, Újmegyeri tér",
+        "geojson": "2026-12-09/G-204-o.dat",
+        "markers": "2026-12-09/M-204-o.dat"
+    },
+      {
+        "name": "204 - Bm. - Rákospalota, Kossuth utca",
+        "geojson": "2026-12-09/G-204-v.dat",
+        "markers": "2026-12-09/M-204-v.dat"
     }
   ]
