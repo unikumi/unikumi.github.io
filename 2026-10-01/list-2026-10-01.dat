@@ -1142,5 +1142,43 @@
         "name": "941184/207 Rožnov p.R. - Kopřivnice, BROSE",
         "geojson": "2026-10-01/G-BRO-207.dat",
         "markers": "2026-10-01/M-BRO-207.dat"
+    },
+    {
+        "name": "641/207 - Kopřivnice - Ostrava,Nám. Rep. /T755",
+        "geojson": "2026-10-01/G-641-207.dat",
+        "markers": "2026-10-01/M-641-207.dat",
+        "filters": "621:203:volneho|621:206:volneho|690:207:palicka"
+    },
+    {
+        "name": "670/210 - Ostrava - Nový Jičín,,aut.nádr. /T755",
+        "geojson": "2026-10-01/G-ODIS-883670-210.dat",
+        "markers": "2026-10-01/M-ODIS-883670-210.dat"
+    },
+    {
+        "name": "621/210 - Nový Jičín - Frýdek-Místek,Frýdek,aut.nádr. /T755",
+        "geojson": "2026-10-01/G-ODIS-883621-212.dat",
+        "markers": "2026-10-01/M-ODIS-883621-212.dat",
+        "filters": "641:210:volneho|641:211:volneho"
+    },
+    {
+        "name": "621/209 - Frýdek-Místek - Nový Jičín,aut.nádr. /T755",
+        "geojson": "2026-10-01/G-621-201.dat",
+        "markers": "2026-10-01/M-621-201.dat",
+        "filters": "371:231:mostem|641:212:volneho|641:213:volneho"
+    },
+    {
+        "name": "670/213 - Nový Jičín - Ostrava,Náměstí Republiky /T755",
+        "geojson": "2026-10-01/G-670-213.dat",
+        "markers": "2026-10-01/M-670-213.dat"
+    },
+    {
+        "name": "331/203 - Ostrava - Mošnov,,Airport nádraží /T755",
+        "geojson": "2026-10-01/G-331-203.dat",
+        "markers": "2026-10-01/M-331-203.dat"
+    },
+    {
+        "name": "999/ÚAN - SAD B. N. 6km 8m /T755",
+        "geojson": "2026-10-01/G-999-UAB.dat",
+        "markers": "2026-10-01/M-999-FRK.dat"
     }
 ]
