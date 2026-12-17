@@ -1,0 +1,57 @@
+[
+    {
+        "name": "Fren\u0161t\u00e1t p.Radh.,,u \u0161kol",
+        "lng": 18.2130104182629,
+        "lat": 49.5455438269723
+    },
+    {
+        "name": "Fren\u0161t\u00e1t p.Radh.,,Doln\u00ed",
+        "lng": 18.203420810382,
+        "lat": 49.5502711036647
+    },
+    {
+        "name": "Fren\u0161t\u00e1t p.Radh.,,rest.Na \u0161enku",
+        "lng": 18.1998075105992,
+        "lat": 49.551791704282
+    },
+    {
+        "name": "Lichnov,,rest.Na Okluku",
+        "lng": 18.1826453103933,
+        "lat": 49.5747656044336
+    },
+    {
+        "name": "Tich\u00e1,,rozc.Tich\u00e1",
+        "lng": 18.188018508102,
+        "lat": 49.5813161302615
+    },
+    {
+        "name": "Kop\u0159ivnice,Vl\u010dovice,u mostu",
+        "lng": 18.1907689103875,
+        "lat": 49.5871756037239
+    },
+    {
+        "name": "Kop\u0159ivnice,Vl\u010dovice,u kostela",
+        "lng": 18.1914925106998,
+        "lat": 49.5917664038587
+    },
+    {
+        "name": "Kop\u0159ivnice,Vl\u010dovice,rozc.",
+        "lng": 18.189297810635,
+        "lat": 49.5977672043475
+    },
+    {
+        "name": "Kop\u0159ivnice,Vl\u010dovice,Z\u00e1b\u0159e\u017eky",
+        "lng": 18.1797800104196,
+        "lat": 49.6022061036217
+    },
+    {
+        "name": "Kop\u0159ivnice,Lubina,rozc.",
+        "lng": 18.1625713512245,
+        "lat": 49.6119973922814
+    },
+    {
+        "name": "Kop\u0159ivnice,,aut.n\u00e1dr.",
+        "lng": 18.148351910884,
+        "lat": 49.6041736036618
+    }
+]
