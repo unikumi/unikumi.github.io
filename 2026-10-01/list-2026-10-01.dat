@@ -1180,5 +1180,61 @@
         "name": "999/ÚAN - SAD B. N. 6km 8m /T755",
         "geojson": "2026-10-01/G-999-UAB.dat",
         "markers": "2026-10-01/M-999-FRK.dat"
+    },
+    {
+        "name": "637/8 - Kozlovice - Kopřivnice,aut.nádr. /T272",
+        "geojson": "2026-10-01/G-ODIS-883637-8.dat",
+        "markers": "2026-10-01/M-ODIS-883637-8.dat"
+    },
+    {
+        "name": "635/17 - Kopřivnice - Frenštát p.Radh.,u škol /T272",
+        "geojson": "2026-10-01/G-ODIS-883635-17.dat",
+        "markers": "2026-10-01/M-ODIS-883635-17.dat",
+        "filters": "641:20:aut"
+    },
+    {
+        "name": "635/26 - Frenštát p.Radh. - Kopřivnice,aut.nádr. /T272",
+        "geojson": "2026-10-01/G-ODIS-883635-26.dat",
+        "markers": "2026-10-01/M-ODIS-883635-26.dat"
+    },
+    {
+        "name": "637/7 - Kopřivnice - Kozlovice,střed /T272",
+        "geojson": "2026-10-01/G-ODIS-883637-7.dat",
+        "markers": "2026-10-01/M-ODIS-883637-7.dat",
+        "filters": "657:23:adamce"
+    },
+    {
+        "name": "637/10 - Kozlovice - Kopřivnice,aut.nádr. /T272",
+        "geojson": "2026-10-01/G-ODIS-883637-10.dat",
+        "markers": "2026-10-01/M-ODIS-883637-10.dat",
+        "filters": "657:22:adamce"
+    },
+    {
+        "name": "663/91 - Kopřivnice MHD /T272",
+        "geojson": "2026-10-01/G-ODIS-883663-91.dat",
+        "markers": "2026-10-01/M-ODIS-883663-91.dat"
+    },
+    {
+        "name": "637/9 - Kopřivnice - Lhotka,střed /T272",
+        "geojson": "2026-10-01/G-ODIS-883637-9.dat",
+        "markers": "2026-10-01/M-ODIS-883637-9.dat",
+        "filters": "657:27:adamce"
+    },
+    {
+        "name": "637/12 - Lhotka - Kopřivnice,aut.nádr. /T272",
+        "geojson": "2026-10-01/G-ODIS-883637-12.dat",
+        "markers": "2026-10-01/M-ODIS-883637-12.dat",
+        "filters": "657:26:adamce"
+    },
+    {
+        "name": "637/11 - Kopřivnice - Lhotka,střed /T272",
+        "geojson": "2026-10-01/G-ODIS-883637-11.dat",
+        "markers": "2026-10-01/M-ODIS-883637-11.dat",
+        "filters": "980:98:stred|657:29:adamce"
+    },
+    {
+        "name": "999/Kozlovice, Říčky",
+        "geojson": "2026-10-01/G-999-KOZ.dat",
+        "markers": "2026-10-01/M-999-FRK.dat"
     }
 ]
