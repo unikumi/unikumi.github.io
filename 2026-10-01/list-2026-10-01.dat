@@ -1156,8 +1156,8 @@
     },
     {
         "name": "621/210 - Nový Jičín - Frýdek-Místek,Frýdek,aut.nádr. /T755",
-        "geojson": "2026-10-01/G-ODIS-883621-212.dat",
-        "markers": "2026-10-01/M-ODIS-883621-212.dat",
+        "geojson": "2026-10-01/G-621-202.dat",
+        "markers": "2026-10-01/M-621-202.dat",
         "filters": "641:210:volneho|641:211:volneho"
     },
     {
