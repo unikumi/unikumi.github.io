@@ -1,0 +1,112 @@
+[
+    {
+        "name": "Lhotka,,st\u0159ed",
+        "lng": 18.2960639049278,
+        "lat": 49.5974168725467
+    },
+    {
+        "name": "Lhotka,,Bahenn\u00e1",
+        "lng": 18.2908697102005,
+        "lat": 49.5945644039248
+    },
+    {
+        "name": "Kozlovice,,u Pali\u010dky",
+        "lng": 18.279421910694,
+        "lat": 49.5949856037246
+    },
+    {
+        "name": "Kozlovice,,\u0158\u00ed\u010dky",
+        "lng": 18.2617358099495,
+        "lat": 49.5946583037803
+    },
+    {
+        "name": "Kozlovice,,st\u0159ed",
+        "lng": 18.2565422098407,
+        "lat": 49.5925653043821
+    },
+    {
+        "name": "Kozlovice,,U v\u00e1hy",
+        "lng": 18.2565586096133,
+        "lat": 49.5889964036852
+    },
+    {
+        "name": "Kozlovice,,u k\u0159\u00ed\u017ee",
+        "lng": 18.2605399895319,
+        "lat": 49.5810878164634
+    },
+    {
+        "name": "Kozlovice,,na kopci",
+        "lng": 18.2511451856318,
+        "lat": 49.5796137389179
+    },
+    {
+        "name": "Tich\u00e1,,u Adamce",
+        "lng": 18.2315275106175,
+        "lat": 49.5705081042783
+    },
+    {
+        "name": "Tich\u00e1,,kult.d\u016fm",
+        "lng": 18.2224872107137,
+        "lat": 49.5714306036033
+    },
+    {
+        "name": "Tich\u00e1,,u l\u00e1vky",
+        "lng": 18.2141044102844,
+        "lat": 49.5712614037381
+    },
+    {
+        "name": "Tich\u00e1,,u lomu",
+        "lng": 18.2033344102733,
+        "lat": 49.5712353036407
+    },
+    {
+        "name": "Tich\u00e1,,rest.Pod H\u016frkou",
+        "lng": 18.1930036102145,
+        "lat": 49.5786725042793
+    },
+    {
+        "name": "Tich\u00e1,,rozc.Tich\u00e1",
+        "lng": 18.188018508102,
+        "lat": 49.5813161302615
+    },
+    {
+        "name": "Kop\u0159ivnice,Vl\u010dovice,u mostu",
+        "lng": 18.1907689103875,
+        "lat": 49.5871756037239
+    },
+    {
+        "name": "Kop\u0159ivnice,Vl\u010dovice,u kostela",
+        "lng": 18.1914925106998,
+        "lat": 49.5917664038587
+    },
+    {
+        "name": "Kop\u0159ivnice,Vl\u010dovice,rozc.",
+        "lng": 18.189297810635,
+        "lat": 49.5977672043475
+    },
+    {
+        "name": "Kop\u0159ivnice,Vl\u010dovice,Z\u00e1b\u0159e\u017eky",
+        "lng": 18.1797800104196,
+        "lat": 49.6022061036217
+    },
+    {
+        "name": "Kop\u0159ivnice,,Erich Jaeger",
+        "lng": 18.1728233101025,
+        "lat": 49.6048636036448
+    },
+    {
+        "name": "Kop\u0159ivnice,,DURA",
+        "lng": 18.1689911101501,
+        "lat": 49.6024214043903
+    },
+    {
+        "name": "Kop\u0159ivnice,,Tatra vr\u00e1t.2",
+        "lng": 18.1592011994805,
+        "lat": 49.6045665866187
+    },
+    {
+        "name": "Kop\u0159ivnice,,aut.n\u00e1dr.",
+        "lng": 18.148351910884,
+        "lat": 49.6041736036618
+    }
+]
