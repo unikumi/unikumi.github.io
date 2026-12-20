@@ -1,0 +1,87 @@
+[
+    {
+        "name": "Hranice,,aut.st.",
+        "lng": 17.740287368107982,
+        "lat": 49.56316132516989
+    },
+    {
+        "name": "Star\u00fd Ji\u010d\u00edn,Dub,rest.",
+        "lng": 17.8823556096078,
+        "lat": 49.5719731038166
+    },
+    {
+        "name": "Star\u00fd Ji\u010d\u00edn,Starojick\u00e1 Lhota,po\u017e.zbroj",
+        "lng": 17.9174953106827,
+        "lat": 49.5733925043825
+    },
+    {
+        "name": "Star\u00fd Ji\u010d\u00edn,,n\u00e1m.",
+        "lng": 17.9603283103424,
+        "lat": 49.5769147042182
+    },
+    {
+        "name": "Nov\u00fd Ji\u010d\u00edn,Lou\u010dka,ZD",
+        "lng": 17.9814808095805,
+        "lat": 49.5840339042701
+    },
+    {
+        "name": "Nov\u00fd Ji\u010d\u00edn,Lou\u010dka,Koruna",
+        "lng": 17.98568990783142,
+        "lat": 49.588925579856664
+    },
+    {
+        "name": "Nov\u00fd Ji\u010d\u00edn,,Palack\u00e9ho gar\u00e1\u017ee",
+        "lng": 17.9970849056153,
+        "lat": 49.5918306370489
+    },
+    {
+        "name": "Nov\u00fd Ji\u010d\u00edn,,Palack\u00e9ho gymn\u00e1zium",
+        "lng": 18.002819468694,
+        "lat": 49.5935466875469
+    },
+    {
+        "name": "Nov\u00fd Ji\u010d\u00edn,,aut.n\u00e1dr.",
+        "lng": 18.0094660107738,
+        "lat": 49.5974850041421
+    },
+    {
+        "name": "Nov\u00fd Ji\u010d\u00edn,,Bezru\u010dova",
+        "lng": 18.0178559327389,
+        "lat": 49.5953600376244
+    },
+    {
+        "name": "P\u0159\u00edbor,,Tatra",
+        "lng": 18.1518833099853,
+        "lat": 49.6421556040556
+    },
+    {
+        "name": "P\u0159\u00edbor,,u \u0161kol",
+        "lng": 18.139656250772454,
+        "lat": 49.63957230720737
+    },
+    {
+        "name": "P\u0159\u00edbor,,\u017eel.st.",
+        "lng": 18.1429686107814,
+        "lat": 49.6363578041292
+    },
+    {
+        "name": "Kop\u0159ivnice,Lubina,Na Holot\u011b",
+        "lng": 18.1527136095263,
+        "lat": 49.6196319042874
+    },
+    {
+        "name": "Kop\u0159ivnice,Lubina,rozc.",
+        "lng": 18.1604196488789,
+        "lat": 49.6137766275005
+    },
+    {
+        "name": "Kop\u0159ivnice,,\u010cs.arm\u00e1dy",
+        "lng": 18.1438350095747,
+        "lat": 49.6010500041591
+    },
+    {
+        "name": "Kop\u0159ivnice,,\u017eel.st.",
+        "lng": 18.1452825105415,
+        "lat": 49.5958531039207
+    }
+]

@@ -1,0 +1,162 @@
+[
+    {
+        "name": "Kop\u0159ivnice,,aut.n\u00e1dr.",
+        "lng": 18.1480997103631,
+        "lat": 49.6042014040252
+    },
+    {
+        "name": "Kop\u0159ivnice,,Kaufland",
+        "lng": 18.1474856100433,
+        "lat": 49.6007222036009
+    },
+    {
+        "name": "Kop\u0159ivnice,,\u017eel.st.",
+        "lng": 18.1454631100342,
+        "lat": 49.5966733041105
+    },
+    {
+        "name": "Kop\u0159ivnice,,\u010cs.arm\u00e1dy",
+        "lng": 18.1448961311284,
+        "lat": 49.6021312672796
+    },
+    {
+        "name": "Kop\u0159ivnice,Lubina,rozc.",
+        "lng": 18.1606083097032,
+        "lat": 49.6137169043874
+    },
+    {
+        "name": "Kop\u0159ivnice,Lubina,Na Holot\u011b",
+        "lng": 18.1522453101898,
+        "lat": 49.6206342039498
+    },
+    {
+        "name": "P\u0159\u00edbor,,\u0160ibe\u0148\u00e1k",
+        "lng": 18.1289625,
+        "lat": 49.6399711
+    },
+    {
+        "name": "P\u0159\u00edbor,,u po\u0161ty",
+        "lng": 18.1410467107532,
+        "lat": 49.6403686042349
+    },
+    {
+        "name": "P\u0159\u00edbor,,u kostela",
+        "lng": 18.1407144102801,
+        "lat": 49.6410728044604
+    },
+    {
+        "name": "P\u0159\u00edbor,,\u0160ibe\u0148\u00e1k",
+        "lng": 18.128874470677808,
+        "lat": 49.64004521304013
+    },
+    {
+        "name": "Sedlnice,,ZD",
+        "lng": 18.0977867095425,
+        "lat": 49.6376364041051
+    },
+    {
+        "name": "Sedlnice,,\u0161kola",
+        "lng": 18.0921961097893,
+        "lat": 49.6442367041291
+    },
+    {
+        "name": "Sedlnice,,u \u010cunt\u016f",
+        "lng": 18.0895119095833,
+        "lat": 49.6515103041124
+    },
+    {
+        "name": "Sedlnice,,obecn\u00ed \u00fa\u0159ad",
+        "lng": 18.0872553099801,
+        "lat": 49.6587094039433
+    },
+    {
+        "name": "Sedlnice,,rozc.Barto\u0161ovice",
+        "lng": 18.0853261107138,
+        "lat": 49.663053303812
+    },
+    {
+        "name": "Sedlnice,,Jednota",
+        "lng": 18.0851350106228,
+        "lat": 49.6701650041785
+    },
+    {
+        "name": "Sedlnice,,\u010cSSS",
+        "lng": 18.079963310141,
+        "lat": 49.6829631044569
+    },
+    {
+        "name": "Stud\u00e9nka,Nov\u00e1 Horka,rozc.Albrechti\u010dky",
+        "lng": 18.0704881103073,
+        "lat": 49.6900050042498
+    },
+    {
+        "name": "Albrechti\u010dky,,Jednota",
+        "lng": 18.0946044097188,
+        "lat": 49.6991511041681
+    },
+    {
+        "name": "Albrechti\u010dky,,mate\u0159sk\u00e1 \u0161kola",
+        "lng": 18.0981653105928,
+        "lat": 49.6996631038719
+    },
+    {
+        "name": "Albrechti\u010dky,,Jednota",
+        "lng": 18.0946044097188,
+        "lat": 49.6991511041681
+    },
+    {
+        "name": "Stud\u00e9nka,Nov\u00e1 Horka",
+        "lng": 18.067283680380644,
+        "lat": 49.69331497491463
+    },
+    {
+        "name": "Stud\u00e9nka,,rozc.k \u017eel.st.",
+        "lng": 18.0606089103228,
+        "lat": 49.7003342037751
+    },
+    {
+        "name": "Stud\u00e9nka,,\u017eel.st.",
+        "lng": 18.0666681094384,
+        "lat": 49.7071408041072
+    },
+    {
+        "name": "Stud\u00e9nka,,rozc.k \u017eel.st.",
+        "lng": 18.0606089103228,
+        "lat": 49.7003342037751
+    },
+    {
+        "name": "Stud\u00e9nka,Butovice,LIDL",
+        "lng": 18.0483570103542,
+        "lat": 49.7071010043146
+    },
+    {
+        "name": "Stud\u00e9nka,Butovice,Budovatelsk\u00e1",
+        "lng": 18.0544181107885,
+        "lat": 49.7104703041233
+    },
+    {
+        "name": "Stud\u00e9nka,Butovice,M\u00edrov\u00e1",
+        "lng": 18.0506525095507,
+        "lat": 49.7142492041877
+    },
+    {
+        "name": "Stud\u00e9nka,Butovice,l\u00e9k\u00e1rna",
+        "lng": 18.043534210332,
+        "lat": 49.7129614040283
+    },
+    {
+        "name": "Stud\u00e9nka,Butovice,rest.Obecn\u00ed",
+        "lng": 18.0381122100225,
+        "lat": 49.7170644043175
+    },
+    {
+        "name": "Stud\u00e9nka,Butovice,transform\u00e1tor",
+        "lng": 18.0321353097991,
+        "lat": 49.7194006043071
+    },
+    {
+        "name": "Stud\u00e9nka,Butovice,STS",
+        "lng": 18.027046009723,
+        "lat": 49.7238310041288
+    }
+]

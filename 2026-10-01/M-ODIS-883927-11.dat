@@ -1,0 +1,62 @@
+[
+    {
+        "name": "P\u0159\u00edbor,,u \u0161kol",
+        "lng": 18.1398339103226,
+        "lat": 49.6395264044491
+    },
+    {
+        "name": "P\u0159\u00edbor,,Tatra",
+        "lng": 18.1517878098834,
+        "lat": 49.64207030433
+    },
+    {
+        "name": "Nov\u00fd Ji\u010d\u00edn,,Bezru\u010dova",
+        "lng": 18.0178827547276,
+        "lat": 49.5952557245921
+    },
+    {
+        "name": "Nov\u00fd Ji\u010d\u00edn,,aut.n\u00e1dr.",
+        "lng": 18.0093700105245,
+        "lat": 49.5978450042589
+    },
+    {
+        "name": "Nov\u00fd Ji\u010d\u00edn,,Palack\u00e9ho gymn\u00e1zium",
+        "lng": 18.0034202842511,
+        "lat": 49.5939552626581
+    },
+    {
+        "name": "Nov\u00fd Ji\u010d\u00edn,,Palack\u00e9ho gar\u00e1\u017ee",
+        "lng": 17.9979324844709,
+        "lat": 49.5921870656963
+    },
+    {
+        "name": "Nov\u00fd Ji\u010d\u00edn,Lou\u010dka,Koruna",
+        "lng": 17.9852218048594,
+        "lat": 49.58862334596712
+    },
+    {
+        "name": "Nov\u00fd Ji\u010d\u00edn,Lou\u010dka,ZD",
+        "lng": 17.9811200095733,
+        "lat": 49.583958104451
+    },
+    {
+        "name": "Star\u00fd Ji\u010d\u00edn,,n\u00e1m.",
+        "lng": 17.9597019100586,
+        "lat": 49.5768519037479
+    },
+    {
+        "name": "Star\u00fd Ji\u010d\u00edn,Starojick\u00e1 Lhota,po\u017e.zbroj",
+        "lng": 17.9172772100606,
+        "lat": 49.5735061039198
+    },
+    {
+        "name": "Star\u00fd Ji\u010d\u00edn,Dub,rest.",
+        "lng": 17.8819839103721,
+        "lat": 49.5721778043836
+    },
+    {
+        "name": "Hranice,,aut.st.",
+        "lng": 17.740271401388476,
+        "lat": 49.56315341738579
+    }
+]

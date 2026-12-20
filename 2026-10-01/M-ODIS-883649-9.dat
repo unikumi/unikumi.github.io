@@ -1,0 +1,182 @@
+[
+    {
+        "name": "B\u00edlovec,,rest.Beseda",
+        "lng": 18.0196986093933,
+        "lat": 49.7598178043017
+    },
+    {
+        "name": "B\u00edlovec,,\u017eel.st.",
+        "lng": 18.0144430827995,
+        "lat": 49.7538018480268
+    },
+    {
+        "name": "B\u00edlovec,,u schod\u016f",
+        "lng": 18.0181950104755,
+        "lat": 49.7534119040179
+    },
+    {
+        "name": "B\u00edlovec,,most k Vel.Albrechtic\u00edm",
+        "lng": 18.0248156104612,
+        "lat": 49.7501894040428
+    },
+    {
+        "name": "Stud\u00e9nka,Butovice,STS",
+        "lng": 18.027046009723,
+        "lat": 49.7238310041288
+    },
+    {
+        "name": "Stud\u00e9nka,Butovice,transform\u00e1tor",
+        "lng": 18.0314561099942,
+        "lat": 49.7197444044602
+    },
+    {
+        "name": "Stud\u00e9nka,Butovice,rest.Obecn\u00ed",
+        "lng": 18.03780721021,
+        "lat": 49.7168883045418
+    },
+    {
+        "name": "Stud\u00e9nka,Butovice,l\u00e9k\u00e1rna",
+        "lng": 18.0435031104996,
+        "lat": 49.7128542039831
+    },
+    {
+        "name": "Stud\u00e9nka,Butovice,M\u00edrov\u00e1",
+        "lng": 18.0506928103905,
+        "lat": 49.7141219040023
+    },
+    {
+        "name": "Stud\u00e9nka,Butovice,Budovatelsk\u00e1",
+        "lng": 18.0540894103725,
+        "lat": 49.7103733040473
+    },
+    {
+        "name": "Stud\u00e9nka,Butovice,LIDL",
+        "lng": 18.0483570103542,
+        "lat": 49.7071010043146
+    },
+    {
+        "name": "Stud\u00e9nka,,rozc.k \u017eel.st.",
+        "lng": 18.0606089103228,
+        "lat": 49.7003342037751
+    },
+    {
+        "name": "Stud\u00e9nka,,\u017eel.st.",
+        "lng": 18.066504409499,
+        "lat": 49.7071131037609
+    },
+    {
+        "name": "Stud\u00e9nka,,rozc.k \u017eel.st.",
+        "lng": 18.0606089103228,
+        "lat": 49.7003342037751
+    },
+    {
+        "name": "Stud\u00e9nka,Nov\u00e1 Horka",
+        "lng": 18.067283680380644,
+        "lat": 49.69331497491463
+    },
+    {
+        "name": "Albrechti\u010dky,,Jednota",
+        "lng": 18.0946044097188,
+        "lat": 49.6991511041681
+    },
+    {
+        "name": "Albrechti\u010dky,,mate\u0159sk\u00e1 \u0161kola",
+        "lng": 18.0981653105928,
+        "lat": 49.6996631038719
+    },
+    {
+        "name": "Albrechti\u010dky,,Jednota",
+        "lng": 18.0946044097188,
+        "lat": 49.6991511041681
+    },
+    {
+        "name": "Stud\u00e9nka,Nov\u00e1 Horka,rozc.Albrechti\u010dky",
+        "lng": 18.0706017098668,
+        "lat": 49.6898558037256
+    },
+    {
+        "name": "Sedlnice,,\u010cSSS",
+        "lng": 18.0797769100966,
+        "lat": 49.6830311043157
+    },
+    {
+        "name": "Sedlnice,,Jednota",
+        "lng": 18.0847122104616,
+        "lat": 49.6711925040328
+    },
+    {
+        "name": "Sedlnice,,rozc.Barto\u0161ovice",
+        "lng": 18.0851608106962,
+        "lat": 49.6630611040954
+    },
+    {
+        "name": "Sedlnice,,obecn\u00ed \u00fa\u0159ad",
+        "lng": 18.0869997096978,
+        "lat": 49.6586469044396
+    },
+    {
+        "name": "Sedlnice,,u \u010cunt\u016f",
+        "lng": 18.0893106099219,
+        "lat": 49.6512839043932
+    },
+    {
+        "name": "Sedlnice,,\u0161kola",
+        "lng": 18.0920531101585,
+        "lat": 49.6442194044775
+    },
+    {
+        "name": "Sedlnice,,ZD",
+        "lng": 18.0977906094646,
+        "lat": 49.6374833040572
+    },
+    {
+        "name": "P\u0159\u00edbor,,\u0160ibe\u0148\u00e1k",
+        "lng": 18.1289625,
+        "lat": 49.6399711
+    },
+    {
+        "name": "P\u0159\u00edbor,,u po\u0161ty",
+        "lng": 18.1410467107532,
+        "lat": 49.6403686042349
+    },
+    {
+        "name": "P\u0159\u00edbor,,u kostela",
+        "lng": 18.1407144102801,
+        "lat": 49.6410728044604
+    },
+    {
+        "name": "P\u0159\u00edbor,,\u0160ibe\u0148\u00e1k",
+        "lng": 18.128874470677808,
+        "lat": 49.64004521304013
+    },
+    {
+        "name": "Kop\u0159ivnice,Lubina,Na Holot\u011b",
+        "lng": 18.1527136095263,
+        "lat": 49.6196319042874
+    },
+    {
+        "name": "Kop\u0159ivnice,Lubina,rozc.",
+        "lng": 18.1604196488789,
+        "lat": 49.6137766275005
+    },
+    {
+        "name": "Kop\u0159ivnice,,\u010cs.arm\u00e1dy",
+        "lng": 18.1438350095747,
+        "lat": 49.6010500041591
+    },
+    {
+        "name": "Kop\u0159ivnice,,\u017eel.st.",
+        "lng": 18.1452825105415,
+        "lat": 49.5958531039207
+    },
+    {
+        "name": "Kop\u0159ivnice,,Kaufland",
+        "lng": 18.1477031105878,
+        "lat": 49.6009019044949
+    },
+    {
+        "name": "Kop\u0159ivnice,,aut.n\u00e1dr.",
+        "lng": 18.148351910884,
+        "lat": 49.6041736036618
+    }
+]
