@@ -1236,5 +1236,35 @@
         "name": "999/Kozlovice, Říčky",
         "geojson": "2026-10-01/G-999-KOZ.dat",
         "markers": "2026-10-01/M-999-FRK.dat"
+    },
+    {
+        "name": "643/12 - Bartošovice - Kopřivnice,aut.nádr.",
+        "geojson": "2026-10-01/G-ODIS-883643-12.dat",
+        "markers": "2026-10-01/M-ODIS-883643-12.dat"
+    },
+    {
+        "name": "649/8 - Kopřivnice - Studénka,Butovice,STS",
+        "geojson": "2026-10-01/G-ODIS-883649-8.dat",
+        "markers": "2026-10-01/M-ODIS-883649-8.dat"
+    },
+    {
+        "name": "649/9 - Bílovec,rest.Beseda - Kopřivnice,aut.nádr.",
+        "geojson": "2026-10-01/G-ODIS-883649-9.dat",
+        "markers": "2026-10-01/M-ODIS-883649-9.dat"
+    },
+    {
+        "name": "927/11V - Příbor,u škol - Hranice,aut.st.",
+        "geojson": "2026-10-01/G-ODIS-883927-11.dat",
+        "markers": "2026-10-01/M-ODIS-883927-11.dat"
+    },
+    {
+        "name": "927/12V - Hranice,aut.st. - Kopřivnice,žel.st.",
+        "geojson": "2026-10-01/G-ODIS-883927-12.dat",
+        "markers": "2026-10-01/M-ODIS-883927-12.dat"
+    },
+    {
+        "name": "649/10 - Kopřivnice - Studénka,Butovice,rest.Obecní",
+        "geojson": "2026-10-01/G-ODIS-883649-10.dat",
+        "markers": "2026-10-01/M-ODIS-883649-10.dat"
     }
 ]
