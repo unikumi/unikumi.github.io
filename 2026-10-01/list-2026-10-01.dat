@@ -1266,5 +1266,20 @@
         "name": "649/10 - Kopřivnice - Studénka,Butovice,rest.Obecní",
         "geojson": "2026-10-01/G-ODIS-883649-10.dat",
         "markers": "2026-10-01/M-ODIS-883649-10.dat"
+    },
+    {
+        "name": "999/STS",
+        "geojson": "2026-10-01/G-999-STS.dat",
+        "markers": "2026-10-01/M-999-FRK.dat"
+    },
+    {
+        "name": "999/HUK",
+        "geojson": "2026-10-01/G-999-HUK.dat",
+        "markers": "2026-10-01/M-999-FRK.dat"
+    },
+    {
+        "name": "999/SKO",
+        "geojson": "2026-10-01/G-999-SKO.dat",
+        "markers": "2026-10-01/M-999-FRK.dat"
     }
 ]
