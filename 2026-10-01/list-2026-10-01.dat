@@ -1263,6 +1263,11 @@
         "markers": "2026-10-01/M-ODIS-883927-11.dat"
     },
     {
+        "name": "927/11Voff - Příbor,u škol - Hranice,aut.st.",
+        "geojson": "2026-10-01/G-ODIS-883927-11VO.dat",
+        "markers": "2026-10-01/M-ODIS-883927-11.dat"
+    },
+    {
         "name": "927/12V - Hranice,aut.st. - Kopřivnice,žel.st.",
         "geojson": "2026-10-01/G-ODIS-883927-12.dat",
         "markers": "2026-10-01/M-ODIS-883927-12.dat"
