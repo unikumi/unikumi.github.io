@@ -1273,6 +1273,11 @@
         "markers": "2026-10-01/M-ODIS-883927-12.dat"
     },
     {
+        "name": "927/12Voff - Hranice,aut.st. - Kopřivnice,žel.st.",
+        "geojson": "2026-10-01/G-ODIS-883927-12VO.dat",
+        "markers": "2026-10-01/M-ODIS-883927-12.dat"
+    },
+    {
         "name": "649/10 - Kopřivnice - Studénka,Butovice,rest.Obecní",
         "geojson": "2026-10-01/G-ODIS-883649-10.dat",
         "markers": "2026-10-01/M-ODIS-883649-10.dat"
