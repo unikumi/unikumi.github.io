@@ -1296,5 +1296,83 @@
         "name": "999/SKO",
         "geojson": "2026-10-01/G-999-SKO.dat",
         "markers": "2026-10-01/M-999-FRK.dat"
+    },
+    {
+        "name": "655/203, 231 - Frenštát P.R. - Trojanovice,rest.Ráztoka /T675",
+        "geojson": "2026-10-01/G-ODIS-883655-205.dat",
+        "markers": "2026-10-01/M-ODIS-883655-205.dat"
+    },
+    {
+        "name": "655/204, 232 - Trojanovice - Frenštát P.R.,u škol /T675",
+        "geojson": "2026-10-01/G-ODIS-883655-206.dat",
+        "markers": "2026-10-01/M-ODIS-883655-206.dat"
+    },
+    {
+        "name": "634/204 - Frenštát p.Radh. - Kopřivnice,,aut.nádr. /T675",
+        "geojson": "2026-10-01/G-634-214.dat",
+        "markers": "2026-10-01/M-634-214.dat"
+    },
+    {
+        "name": "641/205 - Kopřivnice - Ostrava,Mor.Ostrava,Náměstí Republiky /T675",
+        "geojson": "2026-10-01/G-641-207.dat",
+        "markers": "2026-10-01/M-641-207.dat",
+        "filters": "690:205:palicka|621:201:volneho|621:204:volneho"
+    },
+    {
+        "name": "641/206 - Ostrava - Kopřivnice,,aut.nádr. /T675",
+        "geojson": "2026-10-01/G-641-208.dat",
+        "markers": "2026-10-01/M-641-208.dat",
+        "filters": "643:204:skol|621:203:volneho|621:206:volneho"
+    },
+    {
+        "name": "999/KOPŘ. - NOVÝ JIČÍN",
+        "geojson": "2026-10-01/G-999-KNJ.dat",
+        "markers": "2026-10-01/M-999-KNJ.dat"
+    },
+    {
+        "name": "670/207 - Nový Jičín - Ostrava,Mor.Ostrava,Náměstí Republiky /T675",
+        "geojson": "2026-10-01/G-670-207.dat",
+        "markers": "2026-10-01/M-670-207.dat",
+        "filters": "623:208:bartosovice|632:203:airport"
+    },
+    {
+        "name": "376/209 - Ostrava - Hukvaldy,Rychaltice,pod mostem /T675",
+        "geojson": "2026-10-01/G-376-209.dat",
+        "markers": "2026-10-01/M-376-209.dat"
+    },
+    {
+        "name": "376/214 - Hukvaldy - Ostrava,Mor.Ostrava,Náměstí Republiky /T675",
+        "geojson": "2026-10-01/G-376-214.dat",
+        "markers": "2026-10-01/M-376-214.dat",
+        "filters": "312:213:brusperk stred|305:223:mostem"
+    },
+    {
+        "name": "371/211 - Ostrava - Kozlovice,,střed /T675",
+        "geojson": "2026-10-01/G-371-211.dat",
+        "markers": "2026-10-01/M-371-211.dat",
+        "filters": "374:209:brusperk stred"
+    },
+    {
+        "name": "999/KOZLOVICE - FR. P. R. ŽST.",
+        "geojson": "2026-10-01/G-999-KFZ.DAT",
+        "markers": "2026-10-01/M-999-KFZ.dat"
+    },
+    {
+        "name": "371/207 - Ostrava - Kozlovice,,střed /Tx",
+        "geojson": "2026-10-01/G-371-207.dat",
+        "markers": "2026-10-01/M-371-207.dat",
+        "filters": "374:205:brusperk stred"
+    },
+    {
+        "name": "371/212 - Kozlovice - Ostrava,Náměstí Republiky /Tx",
+        "geojson": "2026-10-01/G-371-212.dat",
+        "markers": "2026-10-01/M-371-212.dat",
+        "filters": "374:208:brusperk stred|305:220:pod mostem|980:221:kozlovice stred"
+    },
+    {
+        "name": "641/212 - Ostrava - Kopřivnice,,aut.nádr. /Tx",
+        "geojson": "2026-10-01/G-641-214.dat",
+        "markers": "2026-10-01/M-641-214.dat",
+        "filters": "621:209:volneho|621:212:volneho"
     }
 ]
