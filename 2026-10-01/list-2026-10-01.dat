@@ -1355,7 +1355,8 @@
     {
         "name": "999/KOZLOVICE - FR. P. R. ŽST.",
         "geojson": "2026-10-01/G-999-KFZ.DAT",
-        "markers": "2026-10-01/M-999-KFZ.dat"
+        "markers": "2026-10-01/M-999-KFZ.dat",
+        "filters": "351:19:pod mostem"
     },
     {
         "name": "371/207 - Ostrava - Kozlovice,,střed /Tx",
