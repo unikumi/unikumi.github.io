@@ -565,9 +565,10 @@
                             <!-- Destination (Cíl) in its own dedicated line -->
                             <div class="pl-1 pr-1">
                                 <div class="text-sm font-bold text-white truncate" title="&#9654; ${liveData.cil}">
-                                    &#9654; ${liveData.cil}
+                                    &#9654; ${liveData.cil} ${sub.zastavka ? `<span class="text-xs text-slate-500 italic">(${sub.zastavka})</span>` : ''}
                                 </div>
                             </div>
+                            
 
                             <!-- Collapsible Stop Filter Editor -->
                             <div id="edit-zastavka-${key}" class="hidden bg-slate-900/90 rounded-xl p-2 border border-slate-700/80">
