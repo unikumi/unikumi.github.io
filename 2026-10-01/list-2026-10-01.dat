@@ -1375,5 +1375,15 @@
         "geojson": "2026-10-01/G-641-214.dat",
         "markers": "2026-10-01/M-641-214.dat",
         "filters": "621:209:volneho|621:212:volneho"
+    },
+    {
+        "name": "999/OV NÁM REP - SVINOV MOSTY 6.5km 11m",
+        "geojson": "2026-10-01/G-999-USV.dat",
+        "markers": "2026-10-01/M-999-USV.dat"
+    },
+    {
+        "name": "999/OV SVINOV MOSTY - MH - NÁM REP 8.8km 11m",
+        "geojson": "2026-10-01/G-999-SVU.dat",
+        "markers": "2026-10-01/M-999-SVU.dat"
     }
 ]
